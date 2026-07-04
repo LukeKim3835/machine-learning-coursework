@@ -1,0 +1,18 @@
+# Core scientific stack
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# Deep learning (regression Task 2)
+torch
+
+# Bayesian modelling (regression Task 3, sequential data)
+pymc
+arviz
+
+# Hidden Markov Models (sequential data)
+hmmlearn
+
+# Notebook + dataset fetching (clustering)
+jupyter
